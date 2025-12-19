@@ -4,50 +4,45 @@
     <meta charset="UTF-8">
     <title>traffic-light</title>
      <style>
-        body {
-            height: 100vh;
-             display: flex;
-             flex-direction: column;
-              justify-content: center;
-             align-items: center;
-             background: #f2f2f2;
-             font-family: Arial, sans-serif;
-        }
+      body {
+        height: 100vh;
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: center;
+         background: #f4f4f4;
+      }
 
-       .traffic-light {
-               background: #222;
-               padding: 20px;
-               border-radius: 10px;
-        }
-
-       .light {
-             width: 60px;
-             height: 60px;
-             background: #555;
-             border-radius: 50%;
-             margin: 10px ;
-        }
-
-       .red.active {
-            background: red;
-        }
-
-.yellow.active {
-    background: orange;
+.traffic-light {
+    display: flex;
+    gap: 20px;
+    background: #000;
+    padding: 20px 30px;
+    border-radius: 50px;
 }
 
-.green.active {
-    background: green;
+.light {
+    width: 60px;
+    height: 60px;
+    background: #555;
+    border-radius: 50%;
+    transition: 0.3s;
 }
+
+.red.active { background: red; }
+.yellow.active { background: gold; }
+.green.active { background: limegreen; }
 
 .buttons {
     margin-top: 20px;
 }
 
 button {
-    padding: 8px 15px;
-    margin: 0 5px;
-    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    background: #222;
+    color: white;
 }
 
      </style>
