@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>traffic-light</title>
+     <style>
+        body {
+            height: 100vh;
+             display: flex;
+             flex-direction: column;
+              justify-content: center;
+             align-items: center;
+             background: #f2f2f2;
+             font-family: Arial, sans-serif;
+        }
+
+       .traffic-light {
+               background: #222;
+               padding: 20px;
+               border-radius: 10px;
+        }
+
+       .light {
+             width: 60px;
+             height: 60px;
+             background: #555;
+             border-radius: 50%;
+             margin: 10px ;
+        }
+
+       .red.active {
+            background: red;
+        }
+
+.yellow.active {
+    background: orange;
+}
+
+.green.active {
+    background: green;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+     </style>
+</head>
+<body>
+
+    <div class="traffic-light">
+        <div class="light red"></div>
+        <div class="light yellow"></div>
+        <div class="light green"></div>
+    </div>
+
+    <div class="buttons">
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+    </div>
+
+    <script src="TrafficLight.js"></script>
+</body>
+</html>
